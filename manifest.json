@@ -1,0 +1,449 @@
+{
+  "name": "HANASO Fourth Character — «کیم» (Kim)",
+  "version": "1.0.0",
+  "branch": "main",
+  "date": "2026-11-27",
+  "mission": "TASK-CHAR-04 — Design the Fourth HANASO Character (half-body only, style reference: the second character Yamada per owner directive)",
+  "direction": "Bright Polite Korean Student — Concept C of 3 (VLM-selected, cast-grounded round)",
+  "production_method": "100% Code-Based Illustration — SVG Kit (Node ESM) → baked outputs; zero image-generation",
+  "identity": {
+    "registry_id": "chr-kim",
+    "nameJa": "キム",
+    "nameFa": "کیم",
+    "role": "companion-3",
+    "colorToken": "speaker-4 (#6b4a7a بنفش · روشن #c9aede)",
+    "voiceId": "vv-female-04-bright (VOICEVOX 春日部つむぎ، F0≈255Hz — بالاترین زیرِ گروه)",
+    "apparent_age": "~19-20 (هم‌ردهٔ سورا)",
+    "archetype": "دانشجوی بین‌المللی کره‌ای در توکیو — همکلاسی سورا؛ درخشان، مؤدب، تازه‌وارد گروه",
+    "visual_signature": "باب ماهاگونی موجی با فرق مورب و پیچش بیرونی + یقهٔ ملوانی بنفش + دستمال گردن سرخ + عنبیهٔ بنفشک"
+  },
+  "master_source": "character/source/kim-head.mjs + kim-body.mjs (single source of truth)",
+  "rebuild": "cd character/source && node build.mjs && node gen-expgrid.mjs && node gen-avatar.mjs && node gen-sheet.mjs && node gen-group.mjs && node gen-product.mjs && node build-preview.mjs && node gen-manifest.mjs",
+  "frame_bust": "150 55 300 345 — identical to HANA & YAMADA & SORA (crop-compatible)",
+  "expressions": [
+    "neutral",
+    "happy",
+    "excited",
+    "curious",
+    "surprised",
+    "confused",
+    "thinking",
+    "sad",
+    "disappointed",
+    "embarrassed",
+    "angry",
+    "listening",
+    "speaking"
+  ],
+  "adr018_mapping": {
+    "neutral": "neutral",
+    "happy": "happy",
+    "surprised": "surprised",
+    "apologetic": "disappointed",
+    "thinking": "thinking",
+    "sad": "sad",
+    "confident": "happy"
+  },
+  "files": [
+    {
+      "path": "animation/kim-animation.js",
+      "bytes": 28906,
+      "md5": "dd6a68865c"
+    },
+    {
+      "path": "animation/test-animation.mjs",
+      "bytes": 3644,
+      "md5": "ab499fa2a1"
+    },
+    {
+      "path": "character/expressions/hanaso-kim-exp-neutral.svg",
+      "bytes": 38340,
+      "md5": "fe41383b46"
+    },
+    {
+      "path": "character/expressions/hanaso-kim-exp-happy.svg",
+      "bytes": 38992,
+      "md5": "88c2ce0bc2"
+    },
+    {
+      "path": "character/expressions/hanaso-kim-exp-excited.svg",
+      "bytes": 39033,
+      "md5": "6f3a080fb0"
+    },
+    {
+      "path": "character/expressions/hanaso-kim-exp-curious.svg",
+      "bytes": 38554,
+      "md5": "b76f22d250"
+    },
+    {
+      "path": "character/expressions/hanaso-kim-exp-surprised.svg",
+      "bytes": 39188,
+      "md5": "e019b845f0"
+    },
+    {
+      "path": "character/expressions/hanaso-kim-exp-confused.svg",
+      "bytes": 39350,
+      "md5": "5e60080ae8"
+    },
+    {
+      "path": "character/expressions/hanaso-kim-exp-thinking.svg",
+      "bytes": 40040,
+      "md5": "12b611e18a"
+    },
+    {
+      "path": "character/expressions/hanaso-kim-exp-sad.svg",
+      "bytes": 38393,
+      "md5": "4ceb338cb1"
+    },
+    {
+      "path": "character/expressions/hanaso-kim-exp-disappointed.svg",
+      "bytes": 38268,
+      "md5": "f50d0878ab"
+    },
+    {
+      "path": "character/expressions/hanaso-kim-exp-embarrassed.svg",
+      "bytes": 39158,
+      "md5": "87f6b56222"
+    },
+    {
+      "path": "character/expressions/hanaso-kim-exp-angry.svg",
+      "bytes": 38358,
+      "md5": "e5cdd8c037"
+    },
+    {
+      "path": "character/expressions/hanaso-kim-exp-listening.svg",
+      "bytes": 39421,
+      "md5": "d34ee38d97"
+    },
+    {
+      "path": "character/expressions/hanaso-kim-exp-speaking.svg",
+      "bytes": 38755,
+      "md5": "ec168fb30d"
+    },
+    {
+      "path": "character/source/build.mjs",
+      "bytes": 5107,
+      "md5": "040b291255"
+    },
+    {
+      "path": "character/source/core.mjs",
+      "bytes": 8638,
+      "md5": "c8c99e782b"
+    },
+    {
+      "path": "character/source/gen-avatar.mjs",
+      "bytes": 6281,
+      "md5": "f26f589c68"
+    },
+    {
+      "path": "character/source/gen-expgrid.mjs",
+      "bytes": 5180,
+      "md5": "9081c89479"
+    },
+    {
+      "path": "character/source/gen-group.mjs",
+      "bytes": 6828,
+      "md5": "f2b29cab4c"
+    },
+    {
+      "path": "character/source/gen-manifest.mjs",
+      "bytes": 5091,
+      "md5": "5b7bc9fcc7"
+    },
+    {
+      "path": "character/source/gen-product.mjs",
+      "bytes": 7064,
+      "md5": "25af9b4c1d"
+    },
+    {
+      "path": "character/source/gen-sheet.mjs",
+      "bytes": 5383,
+      "md5": "3d01b619ba"
+    },
+    {
+      "path": "character/source/build-preview.mjs",
+      "bytes": 11540,
+      "md5": "acb46c7c7e"
+    },
+    {
+      "path": "character/source/kim-body.mjs",
+      "bytes": 17244,
+      "md5": "c099c27d78"
+    },
+    {
+      "path": "character/source/kim-head.mjs",
+      "bytes": 15868,
+      "md5": "360f24771f"
+    },
+    {
+      "path": "character/svg/hanaso-kim-bust.svg",
+      "bytes": 42430,
+      "md5": "4d63114ca5"
+    },
+    {
+      "path": "character/svg/hanaso-kim-face.svg",
+      "bytes": 38396,
+      "md5": "f3219d2917"
+    },
+    {
+      "path": "character/svg/hanaso-kim-avatar.svg",
+      "bytes": 19018,
+      "md5": "9f51a1d269"
+    },
+    {
+      "path": "character/svg/hanaso-kim-character-sheet.svg",
+      "bytes": 139292,
+      "md5": "8e14f928f5"
+    },
+    {
+      "path": "character/svg/hanaso-kim-exp-grid.svg",
+      "bytes": 509087,
+      "md5": "0145659ecd"
+    },
+    {
+      "path": "character/svg/group-duo-paper.svg",
+      "bytes": 91844,
+      "md5": "d2a0b8c0c8"
+    },
+    {
+      "path": "character/svg/group-duo-indigo.svg",
+      "bytes": 91739,
+      "md5": "822b20d177"
+    },
+    {
+      "path": "character/svg/group-quartet-paper.svg",
+      "bytes": 200547,
+      "md5": "f96f752ccf"
+    },
+    {
+      "path": "character/svg/group-quartet-indigo.svg",
+      "bytes": 199992,
+      "md5": "a62d205672"
+    },
+    {
+      "path": "character/svg/product-desktop.svg",
+      "bytes": 42951,
+      "md5": "d29787c93a"
+    },
+    {
+      "path": "character/svg/product-mobile.svg",
+      "bytes": 42644,
+      "md5": "0cdc7869f6"
+    },
+    {
+      "path": "concepts/source/core.mjs",
+      "bytes": 8638,
+      "md5": "c8c99e782b"
+    },
+    {
+      "path": "concepts/source/kit4.mjs",
+      "bytes": 10077,
+      "md5": "567599febf"
+    },
+    {
+      "path": "concepts/source/builder4.mjs",
+      "bytes": 26448,
+      "md5": "7fd4fe2fb3"
+    },
+    {
+      "path": "concepts/source/gen-concepts.mjs",
+      "bytes": 3286,
+      "md5": "69134e6763"
+    },
+    {
+      "path": "concepts/svg/concept-a-bust.svg",
+      "bytes": 38863,
+      "md5": "3f47faa81e"
+    },
+    {
+      "path": "concepts/svg/concept-a-face.svg",
+      "bytes": 38857,
+      "md5": "6fd5f2d9f1"
+    },
+    {
+      "path": "concepts/svg/concept-b-bust.svg",
+      "bytes": 31895,
+      "md5": "a530c5dbab"
+    },
+    {
+      "path": "concepts/svg/concept-b-face.svg",
+      "bytes": 31889,
+      "md5": "7292a10c6e"
+    },
+    {
+      "path": "concepts/svg/concept-c-bust.svg",
+      "bytes": 28494,
+      "md5": "67c6c98359"
+    },
+    {
+      "path": "concepts/svg/concept-c-face.svg",
+      "bytes": 28488,
+      "md5": "19522be49f"
+    },
+    {
+      "path": "concepts/svg/concepts-comparison.svg",
+      "bytes": 100656,
+      "md5": "522f26cb64"
+    },
+    {
+      "path": "preview/index.html",
+      "bytes": 1524970,
+      "md5": "8edf571756"
+    },
+    {
+      "path": "brief/character-design-brief.fa.md",
+      "bytes": 15108,
+      "md5": "3d0948ba56"
+    },
+    {
+      "path": "reports/final-report.fa.md",
+      "bytes": 12164,
+      "md5": "6bd5f7197d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6571,
+      "md5": "aee06a2f36"
+    },
+    {
+      "path": "reports/renders/anim-happy.png",
+      "bytes": 81145,
+      "md5": "74ebec0e7a"
+    },
+    {
+      "path": "reports/renders/anim-speaking.png",
+      "bytes": 83538,
+      "md5": "47606110a9"
+    },
+    {
+      "path": "reports/renders/anim-surprised.png",
+      "bytes": 81913,
+      "md5": "bd047db4da"
+    },
+    {
+      "path": "reports/renders/concept-a-bust.png",
+      "bytes": 157771,
+      "md5": "7a1d39eddf"
+    },
+    {
+      "path": "reports/renders/concept-b-bust.png",
+      "bytes": 112323,
+      "md5": "74471c5ff1"
+    },
+    {
+      "path": "reports/renders/concept-c-bust.png",
+      "bytes": 112210,
+      "md5": "2d9b74cedc"
+    },
+    {
+      "path": "reports/renders/concepts-sheet.png",
+      "bytes": 262797,
+      "md5": "11103ed623"
+    },
+    {
+      "path": "reports/renders/group-duo-indigo.png",
+      "bytes": 160706,
+      "md5": "b6efbeea9d"
+    },
+    {
+      "path": "reports/renders/group-duo-paper.png",
+      "bytes": 174901,
+      "md5": "9608526761"
+    },
+    {
+      "path": "reports/renders/group-quartet-indigo.png",
+      "bytes": 332982,
+      "md5": "6f043a7ba7"
+    },
+    {
+      "path": "reports/renders/group-quartet-paper.png",
+      "bytes": 372664,
+      "md5": "e8f40d396f"
+    },
+    {
+      "path": "reports/renders/hanaso-kim-avatar.png",
+      "bytes": 71338,
+      "md5": "aafa2cf64c"
+    },
+    {
+      "path": "reports/renders/hanaso-kim-bust.png",
+      "bytes": 239475,
+      "md5": "bb315417d5"
+    },
+    {
+      "path": "reports/renders/hanaso-kim-face.png",
+      "bytes": 202950,
+      "md5": "bc6529c352"
+    },
+    {
+      "path": "reports/renders/kim-avatar-48.png",
+      "bytes": 12405,
+      "md5": "b974a37903"
+    },
+    {
+      "path": "reports/renders/kim-character-sheet.png",
+      "bytes": 312259,
+      "md5": "6f39f2c7f2"
+    },
+    {
+      "path": "reports/renders/kim-exp-grid.png",
+      "bytes": 844394,
+      "md5": "58928a0c43"
+    },
+    {
+      "path": "reports/renders/product-desktop.png",
+      "bytes": 236327,
+      "md5": "86bcda3675"
+    },
+    {
+      "path": "reports/renders/product-mobile.png",
+      "bytes": 123844,
+      "md5": "50057e34f8"
+    },
+    {
+      "path": "reports/vlm/vlm-final-gate.json",
+      "bytes": 3936,
+      "md5": "eea1c442ef"
+    },
+    {
+      "path": "reports/vlm/vlm-kim-c1.json",
+      "bytes": 7513,
+      "md5": "090dbb6e76"
+    },
+    {
+      "path": "reports/vlm/vlm-kim-c2.json",
+      "bytes": 4461,
+      "md5": "9098eb35a6"
+    },
+    {
+      "path": "reports/vlm/vlm-kim-d1.json",
+      "bytes": 5643,
+      "md5": "7e5d29f329"
+    },
+    {
+      "path": "reports/vlm/vlm-kim-d2.json",
+      "bytes": 4700,
+      "md5": "087d4f5f7b"
+    },
+    {
+      "path": "reports/vlm/vlm-kim-d3.json",
+      "bytes": 3752,
+      "md5": "c4c7fec128"
+    },
+    {
+      "path": "reports/vlm/vlm-kim-fg1.json",
+      "bytes": 4582,
+      "md5": "cd8616743d"
+    },
+    {
+      "path": "reports/vlm/vlm-kim-p1.json",
+      "bytes": 4996,
+      "md5": "1ef4310df1"
+    },
+    {
+      "path": "reports/vlm/vlm-kim-p2.json",
+      "bytes": 3493,
+      "md5": "b03e2a093d"
+    }
+  ]
+}

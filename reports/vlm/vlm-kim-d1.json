@@ -1,0 +1,29 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "# DESIGN QA — Kim (HANASO #4), Round 1\n\n## Defect List\n\n1. **CRITICAL — Hair does NOT read wavy.** All four images show a straight, smooth bob with flat sweep lines — this is essentially Sora's silhouette with a side sweep. Zero wave texture, no S-curves in the strands, no outward curl at the ends (ends flip inward/straight). The core differentiator from Sora is missing. (Images 1–4, all hair volumes)\n\n2. **CRITICAL — Side part unreadable.** The hairline swoosh lines on the forehead (Images 1, 2, 3) are faint sketchy strokes floating on the scalp, not an actual part line. The part direction is ambiguous — reads as a fringe sweep, not a parted bob.\n\n3. **MAJOR — Stray/orphan scalp strokes.** The thin brown swoosh lines across the forehead (between hairline and brows, Images 1–3, e.g. neutral/angry/speaking cells) look like unintentional pencil marks, not hair. They cross into bare-skin territory with no anchoring.\n\n4. **MAJOR — Gap between bang and face at viewer-right temple.** In Images 1–2 the long side lock separates from the brow area leaving an exposed skin sliver and a doubled outline; hair doesn't seal against the face. (Left cheek in Image 2 also shows the lock overlapping the eye region awkwardly.)\n\n5. **MAJOR — Orphan curved strokes below both ears** (Images 1–2, ~ear-jaw level). Two grey-brown C-curves dangle like loose wires/earrings with no fill or endpoint connection. In the grid they appear in every cell. Either intended as hair-tuck hints or stray paths — both cases need cleanup.\n\n6. **MAJOR — Ears malformed/asymmetric.** Ear shapes are flat skin blobs sticking out at odd heights; viewer-left ear sits lower and further back than right. (Images 1–2)\n\n7. **MAJOR — Torso reads as a blanket/shroud, not a blouse.** The body is one undifferentiated cream mass with no shoulder line, no arm separation, no sleeve bands. The character looks wrapped in fabric. Sleeve bands are entirely absent. (Images 1, 3)\n\n8. **MAJOR — Sailor collar fails spec.** It renders as a rounded purple triangle bib, not a clean symmetric band with defined back flaps and front V. Also a thin stray horizontal cream line cuts across the collar interior. (Image 1, chest)\n\n9. **MAJOR — Neckerchief tails malformed.** The two red tails curve inward toward each other like parentheses/tusks rather than hanging as two straight angled tails; knot is small and lumpy, tails touch/overlap the collar edge with doubled outlines. (Images 1–3)\n\n10. **MINOR — Eye construction incomplete.** Iris + pupil + 2 highlights + lash line present, but the upper lash line is doubled/broken at the outer corners (Image 2, both eyes), and lower lid line is missing entirely on most expressions (present only as inconsistent smudges). Lash line thickness varies per grid cell (e.g. curious, sad).\n\n11. **MINOR — Hairline/brow spacing too tight on viewer-left.** In Images 1–2 the bang descends nearly to the left eyebrow, crowding it, while the right brow has generous space — asymmetric forehead real estate.\n\n12. **MINOR — Expression grid: several eyes are droopy/mis-shapen.** \"Curious,\" \"disappointed,\" and \"embarrassed\" have uneven iris sizes and sagging lids that read as tired rather than intended emotion; \"confused\" brows are nearly invisible. Grid is otherwise healthy — 13 distinct states, no corrupted faces, blank row-3 slots are acceptable.\n\n13. **MINOR — Avatar (Image 4): identity partially readable.** Bob + purple collar + red knot do read, but eyes shrink disproportionately, blush circles appear that don't exist in the main set (inconsistent), and the wavy distinction is invisible (see #1). Neck joint slightly off-center.\n\n## What passes\n- Violet iris, mahogany hair color: correct. \n- Face proportions and neck join: acceptable, chin/jaw clean.\n- Age read ~19–20, bright-polite tone: reads fine in Images 1–3; grid expressions are on-model personality-wise.\n\n## Verdict\n**NEEDS FIXES — not ship-ready.**\n\nBlockers: (1) rebuild hair as a genuinely WAVY bob with visible side part and OUTWARD end-curls to differentiate from Sora; (2) fix collar/necktie/body construction; (3) remove orphan ear strokes and forehead stray strokes; (4) seal hair-face gaps. Round 2 required.",
+        "reasoning_content": "Harsh QA. Note visible defects: hair reads straight/flat, not wavy; no outward curl; no clear side part visible; forehead has sketchy stray hair-swoosh strokes; hair gaps at right temple (viewer left?) — the bang gap showing scalp near right eyebrow; ears asymmetric/orphan curved strokes (earring-like stray strokes below ears); body covered by blanket-like shape — arms missing/sleeves hidden; sleeve bands not visible; collar reads as rounded triangle, not a clean sailor band; expression grid only 13 (10+3, last cells empty — grid has blank slots, that's fine?); only 13 cells exist; embarrassed eye looks asymmetrical; avatar: eyes too small, blush, still not wavy. Also age read OK. Ears: stray curl strokes look like loose wires.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1795797558,
+  "id": "20261128003849cb336cbe29e34330",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261128003849cb336cbe29e34330",
+  "usage": {
+    "completion_tokens": 1200,
+    "completion_tokens_details": {
+      "reasoning_tokens": 169
+    },
+    "prompt_tokens": 7338,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 8538
+  }
+}
